@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prometey73.ru/sitemap.xml
